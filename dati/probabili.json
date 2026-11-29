@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato": "2026-11-28T16:00:45.339Z",
+ "generato": "2026-11-29T15:57:24.989Z",
  "fonte": "https://www.fantacalcio.it/probabili-formazioni-serie-a",
  "giornata": 13,
  "giornateDiscordi": [
@@ -108,7 +108,7 @@
    "stadio": "Benito Stirpe"
   },
   "Torino": {
-   "modulo": "3-5-2",
+   "modulo": "4-4-2",
    "inCasa": true,
    "avversario": "Lazio",
    "data": "sabato 28 novembre, 18:00",
@@ -143,21 +143,21 @@
    "stadio": "Bluenergy Stadium"
   },
   "Fiorentina": {
-   "modulo": "4-2-3-1",
+   "modulo": "4-3-3",
    "inCasa": false,
    "avversario": "Udinese",
    "data": "domenica 29 novembre, 12:30",
    "stadio": "Bluenergy Stadium"
   },
   "Sassuolo": {
-   "modulo": "3-4-3",
+   "modulo": "4-3-3",
    "inCasa": true,
    "avversario": "Napoli",
    "data": "domenica 29 novembre, 15:00",
    "stadio": "Mapei Stadium"
   },
   "Napoli": {
-   "modulo": "3-4-2-1",
+   "modulo": "4-3-3",
    "inCasa": false,
    "avversario": "Sassuolo",
    "data": "domenica 29 novembre, 15:00",
@@ -185,7 +185,7 @@
    "stadio": "Giuseppe Sinigaglia"
   },
   "Juventus": {
-   "modulo": "3-4-2-1",
+   "modulo": "4-4-2",
    "inCasa": false,
    "avversario": "Como",
    "data": "domenica 29 novembre, 20:45",
@@ -298,7 +298,7 @@
    "nome": "Dimarco",
    "squadra": "Inter",
    "ruolo": "D",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -361,7 +361,7 @@
    "nome": "Berardi",
    "squadra": "Sassuolo",
    "ruolo": "A",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -370,9 +370,9 @@
    "nome": "Politano",
    "squadra": "Napoli",
    "ruolo": "C",
-   "pct": 55,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "543": {
    "id": 543,
@@ -415,7 +415,7 @@
    "nome": "Zaccagni",
    "squadra": "Lazio",
    "ruolo": "C",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -443,7 +443,7 @@
    "squadra": "Genoa",
    "ruolo": "C",
    "pct": 60,
-   "titolare": true,
+   "titolare": false,
    "incerto": true
   },
   "801": {
@@ -478,16 +478,16 @@
    "nome": "Spinazzola",
    "squadra": "Napoli",
    "ruolo": "D",
-   "pct": 55,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "1870": {
    "id": 1870,
    "nome": "Barella",
    "squadra": "Inter",
    "ruolo": "C",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -505,7 +505,7 @@
    "nome": "Di Gennaro",
    "squadra": "Inter",
    "ruolo": "P",
-   "pct": 1,
+   "pct": 5,
    "titolare": false,
    "incerto": true
   },
@@ -523,7 +523,7 @@
    "nome": "Mandragora",
    "squadra": "Torino",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -541,7 +541,7 @@
    "nome": "Simeone",
    "squadra": "Torino",
    "ruolo": "A",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -613,7 +613,7 @@
    "nome": "Milinkovic-Savic V.",
    "squadra": "Napoli",
    "ruolo": "P",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -650,7 +650,7 @@
    "squadra": "Udinese",
    "ruolo": "D",
    "pct": 55,
-   "titolare": true,
+   "titolare": false,
    "incerto": true
   },
   "2423": {
@@ -676,7 +676,7 @@
    "nome": "De Gea",
    "squadra": "Fiorentina",
    "ruolo": "P",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -694,7 +694,7 @@
    "nome": "Matic",
    "squadra": "Sassuolo",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -739,7 +739,7 @@
    "nome": "Martinez L.",
    "squadra": "Inter",
    "ruolo": "A",
-   "pct": 85,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -757,7 +757,7 @@
    "nome": "Zaniolo",
    "squadra": "Udinese",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -784,9 +784,9 @@
    "nome": "Provedel",
    "squadra": "Inter",
    "ruolo": "P",
-   "pct": 30,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "2832": {
    "id": 2832,
@@ -811,7 +811,7 @@
    "nome": "Frattesi",
    "squadra": "Lazio",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -820,7 +820,7 @@
    "nome": "Traorè Hj.",
    "squadra": "Genoa",
    "ruolo": "C",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -847,16 +847,16 @@
    "nome": "Caleta-Car",
    "squadra": "Sassuolo",
    "ruolo": "D",
-   "pct": 40,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "4159": {
    "id": 4159,
    "nome": "Akanji",
    "squadra": "Inter",
    "ruolo": "D",
-   "pct": 85,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -865,7 +865,7 @@
    "nome": "Pavard",
    "squadra": "Inter",
    "ruolo": "D",
-   "pct": 55,
+   "pct": 40,
    "titolare": false,
    "incerto": true
   },
@@ -883,7 +883,7 @@
    "nome": "Zambo Anguissa",
    "squadra": "Napoli",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -892,7 +892,7 @@
    "nome": "Muric",
    "squadra": "Sassuolo",
    "ruolo": "P",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -910,7 +910,7 @@
    "nome": "Kabasele",
    "squadra": "Udinese",
    "ruolo": "D",
-   "pct": 85,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -982,7 +982,7 @@
    "nome": "Walukiewicz",
    "squadra": "Sassuolo",
    "ruolo": "D",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1000,7 +1000,7 @@
    "nome": "Ranieri L.",
    "squadra": "Fiorentina",
    "ruolo": "D",
-   "pct": 85,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1018,7 +1018,7 @@
    "nome": "Rrahmani",
    "squadra": "Napoli",
    "ruolo": "D",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1054,16 +1054,16 @@
    "nome": "Esposito Se.",
    "squadra": "Sassuolo",
    "ruolo": "A",
-   "pct": 90,
-   "titolare": true,
-   "incerto": false
+   "pct": 60,
+   "titolare": false,
+   "incerto": true
   },
   "4465": {
    "id": 4465,
    "nome": "Fagioli",
    "squadra": "Fiorentina",
    "ruolo": "C",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1126,7 +1126,7 @@
    "nome": "Tomori",
    "squadra": "Milan",
    "ruolo": "D",
-   "pct": 55,
+   "pct": 60,
    "titolare": false,
    "incerto": true
   },
@@ -1135,7 +1135,7 @@
    "nome": "McTominay",
    "squadra": "Napoli",
    "ruolo": "C",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1153,7 +1153,7 @@
    "nome": "Pedraza",
    "squadra": "Lazio",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1180,9 +1180,9 @@
    "nome": "Thuram",
    "squadra": "Inter",
    "ruolo": "A",
-   "pct": 60,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "4887": {
    "id": 4887,
@@ -1207,9 +1207,9 @@
    "nome": "Douglas Luiz",
    "squadra": "Juventus",
    "ruolo": "C",
-   "pct": 60,
+   "pct": 75,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "4925": {
    "id": 4925,
@@ -1234,9 +1234,9 @@
    "nome": "Brescianini",
    "squadra": "Fiorentina",
    "ruolo": "C",
-   "pct": 60,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "4952": {
    "id": 4952,
@@ -1270,7 +1270,7 @@
    "nome": "Messias",
    "squadra": "Genoa",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1288,18 +1288,18 @@
    "nome": "Kalulu",
    "squadra": "Juventus",
    "ruolo": "D",
-   "pct": 55,
+   "pct": 75,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "4994": {
    "id": 4994,
    "nome": "Vojvoda",
    "squadra": "Udinese",
    "ruolo": "D",
-   "pct": 60,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "4998": {
    "id": 4998,
@@ -1309,15 +1309,6 @@
    "pct": 60,
    "titolare": false,
    "incerto": true
-  },
-  "5022": {
-   "id": 5022,
-   "nome": "Pavlovic",
-   "squadra": "Milan",
-   "ruolo": "D",
-   "pct": 70,
-   "titolare": true,
-   "incerto": false
   },
   "5029": {
    "id": 5029,
@@ -1337,15 +1328,6 @@
    "titolare": false,
    "incerto": true
   },
-  "5116": {
-   "id": 5116,
-   "nome": "Martinez Jo.",
-   "squadra": "Inter",
-   "ruolo": "P",
-   "pct": 70,
-   "titolare": true,
-   "incerto": false
-  },
   "5119": {
    "id": 5119,
    "nome": "Samardzic",
@@ -1360,7 +1342,7 @@
    "nome": "Gilmour",
    "squadra": "Napoli",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1369,18 +1351,18 @@
    "nome": "Jones C.",
    "squadra": "Inter",
    "ruolo": "C",
-   "pct": 55,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "5273": {
    "id": 5273,
    "nome": "Estupinan",
    "squadra": "Milan",
    "ruolo": "D",
-   "pct": 60,
-   "titolare": false,
-   "incerto": true
+   "pct": 85,
+   "titolare": true,
+   "incerto": false
   },
   "5295": {
    "id": 5295,
@@ -1432,7 +1414,7 @@
    "nome": "Dragusin",
    "squadra": "Fiorentina",
    "ruolo": "D",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1549,7 +1531,7 @@
    "nome": "Vasquez",
    "squadra": "Genoa",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1558,9 +1540,9 @@
    "nome": "Cambiaso",
    "squadra": "Juventus",
    "ruolo": "D",
-   "pct": 55,
-   "titolare": false,
-   "incerto": true
+   "pct": 80,
+   "titolare": true,
+   "incerto": false
   },
   "5526": {
    "id": 5526,
@@ -1585,7 +1567,7 @@
    "nome": "Kamara H.",
    "squadra": "Udinese",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1648,7 +1630,7 @@
    "nome": "Sarr P.",
    "squadra": "Juventus",
    "ruolo": "C",
-   "pct": 60,
+   "pct": 50,
    "titolare": false,
    "incerto": true
   },
@@ -1666,7 +1648,7 @@
    "nome": "Vlasic",
    "squadra": "Torino",
    "ruolo": "C",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1738,9 +1720,9 @@
    "nome": "Patterson",
    "squadra": "Torino",
    "ruolo": "D",
-   "pct": 55,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "5757": {
    "id": 5757,
@@ -1757,7 +1739,7 @@
    "squadra": "Juventus",
    "ruolo": "C",
    "pct": 55,
-   "titolare": true,
+   "titolare": false,
    "incerto": true
   },
   "5791": {
@@ -1765,8 +1747,8 @@
    "nome": "Frendrup",
    "squadra": "Genoa",
    "ruolo": "C",
-   "pct": 55,
-   "titolare": true,
+   "pct": 50,
+   "titolare": false,
    "incerto": true
   },
   "5792": {
@@ -1810,9 +1792,9 @@
    "nome": "Gila",
    "squadra": "Milan",
    "ruolo": "D",
-   "pct": 60,
+   "pct": 80,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "5838": {
    "id": 5838,
@@ -1828,9 +1810,9 @@
    "nome": "Olivera",
    "squadra": "Napoli",
    "ruolo": "D",
-   "pct": 60,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "5841": {
    "id": 5841,
@@ -1846,7 +1828,7 @@
    "nome": "Thorstvedt",
    "squadra": "Sassuolo",
    "ruolo": "C",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1855,7 +1837,7 @@
    "nome": "Lovric",
    "squadra": "Udinese",
    "ruolo": "C",
-   "pct": 75,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1864,9 +1846,9 @@
    "nome": "Doig",
    "squadra": "Sassuolo",
    "ruolo": "D",
-   "pct": 60,
-   "titolare": false,
-   "incerto": true
+   "pct": 95,
+   "titolare": true,
+   "incerto": false
   },
   "5858": {
    "id": 5858,
@@ -1900,9 +1882,9 @@
    "nome": "Carlos Augusto",
    "squadra": "Inter",
    "ruolo": "D",
-   "pct": 60,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "5878": {
    "id": 5878,
@@ -1910,15 +1892,6 @@
    "squadra": "Monza",
    "ruolo": "C",
    "pct": 30,
-   "titolare": false,
-   "incerto": true
-  },
-  "5880": {
-   "id": 5880,
-   "nome": "Ciurria",
-   "squadra": "Monza",
-   "ruolo": "C",
-   "pct": 10,
    "titolare": false,
    "incerto": true
   },
@@ -1945,9 +1918,9 @@
    "nome": "Casadei",
    "squadra": "Torino",
    "ruolo": "C",
-   "pct": 60,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "5918": {
    "id": 5918,
@@ -2044,7 +2017,7 @@
    "nome": "Ellertsson",
    "squadra": "Genoa",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2053,7 +2026,7 @@
    "nome": "Abankwah",
    "squadra": "Udinese",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2062,9 +2035,9 @@
    "nome": "Sulemana I.",
    "squadra": "Sassuolo",
    "ruolo": "C",
-   "pct": 60,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "6039": {
    "id": 6039,
@@ -2089,7 +2062,7 @@
    "nome": "Ehizibue",
    "squadra": "Genoa",
    "ruolo": "D",
-   "pct": 85,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2098,7 +2071,7 @@
    "nome": "Hojlund",
    "squadra": "Napoli",
    "ruolo": "A",
-   "pct": 65,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2116,7 +2089,7 @@
    "nome": "Laurientè",
    "squadra": "Sassuolo",
    "ruolo": "A",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2152,9 +2125,9 @@
    "nome": "Gineitis",
    "squadra": "Torino",
    "ruolo": "C",
-   "pct": 55,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "6190": {
    "id": 6190,
@@ -2170,7 +2143,7 @@
    "nome": "Belahyane",
    "squadra": "Lazio",
    "ruolo": "C",
-   "pct": 85,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2179,9 +2152,9 @@
    "nome": "Beukema",
    "squadra": "Napoli",
    "ruolo": "D",
-   "pct": 60,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "6204": {
    "id": 6204,
@@ -2215,9 +2188,9 @@
    "nome": "Zarraga",
    "squadra": "Udinese",
    "ruolo": "C",
-   "pct": 40,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "6215": {
    "id": 6215,
@@ -2233,7 +2206,7 @@
    "nome": "Bisseck",
    "squadra": "Inter",
    "ruolo": "D",
-   "pct": 85,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2296,16 +2269,16 @@
    "nome": "Diouf",
    "squadra": "Inter",
    "ruolo": "C",
-   "pct": 55,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "6294": {
    "id": 6294,
    "nome": "Ndour",
    "squadra": "Fiorentina",
    "ruolo": "C",
-   "pct": 85,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2315,7 +2288,7 @@
    "squadra": "Lazio",
    "ruolo": "D",
    "pct": 55,
-   "titolare": true,
+   "titolare": false,
    "incerto": true
   },
   "6320": {
@@ -2323,9 +2296,9 @@
    "nome": "Doekhi",
    "squadra": "Lazio",
    "ruolo": "D",
-   "pct": 60,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "6344": {
    "id": 6344,
@@ -2350,16 +2323,16 @@
    "nome": "Ramos G.",
    "squadra": "Milan",
    "ruolo": "A",
-   "pct": 60,
+   "pct": 85,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "6398": {
    "id": 6398,
    "nome": "Isaksen",
    "squadra": "Lazio",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2404,7 +2377,7 @@
    "nome": "Okoye",
    "squadra": "Udinese",
    "ruolo": "P",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2413,7 +2386,7 @@
    "nome": "Mandas",
    "squadra": "Lazio",
    "ruolo": "P",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2431,18 +2404,9 @@
    "nome": "Comuzzo",
    "squadra": "Torino",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
-  },
-  "6496": {
-   "id": 6496,
-   "nome": "Bartesaghi",
-   "squadra": "Milan",
-   "ruolo": "D",
-   "pct": 15,
-   "titolare": false,
-   "incerto": true
   },
   "6503": {
    "id": 6503,
@@ -2467,7 +2431,7 @@
    "nome": "Camarda",
    "squadra": "Milan",
    "ruolo": "A",
-   "pct": 30,
+   "pct": 50,
    "titolare": false,
    "incerto": true
   },
@@ -2485,7 +2449,7 @@
    "nome": "Jimenez A.",
    "squadra": "Fiorentina",
    "ruolo": "D",
-   "pct": 85,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2494,7 +2458,7 @@
    "nome": "Perri",
    "squadra": "Torino",
    "ruolo": "P",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2512,9 +2476,9 @@
    "nome": "Noslin",
    "squadra": "Lazio",
    "ruolo": "A",
-   "pct": 55,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "6569": {
    "id": 6569,
@@ -2531,15 +2495,6 @@
    "squadra": "Roma",
    "ruolo": "A",
    "pct": 55,
-   "titolare": false,
-   "incerto": true
-  },
-  "6592": {
-   "id": 6592,
-   "nome": "Forson O.",
-   "squadra": "Monza",
-   "ruolo": "C",
-   "pct": 20,
    "titolare": false,
    "incerto": true
   },
@@ -2566,7 +2521,7 @@
    "nome": "Dele-Bashiru",
    "squadra": "Lazio",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2593,16 +2548,16 @@
    "nome": "Marin R.",
    "squadra": "Napoli",
    "ruolo": "D",
-   "pct": 90,
-   "titolare": true,
-   "incerto": false
+   "pct": 55,
+   "titolare": false,
+   "incerto": true
   },
   "6642": {
    "id": 6642,
    "nome": "Coco",
    "squadra": "Torino",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2611,7 +2566,7 @@
    "nome": "Adams C.",
    "squadra": "Torino",
    "ruolo": "A",
-   "pct": 85,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2638,7 +2593,7 @@
    "nome": "Marcandalli",
    "squadra": "Genoa",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2683,7 +2638,7 @@
    "nome": "Idzes",
    "squadra": "Sassuolo",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2710,7 +2665,7 @@
    "nome": "Karlstrom",
    "squadra": "Udinese",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2728,7 +2683,7 @@
    "nome": "Ekkelenkamp",
    "squadra": "Udinese",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2746,7 +2701,7 @@
    "nome": "Woltemade",
    "squadra": "Juventus",
    "ruolo": "A",
-   "pct": 80,
+   "pct": 85,
    "titolare": true,
    "incerto": false
   },
@@ -2773,7 +2728,7 @@
    "nome": "Marianucci",
    "squadra": "Napoli",
    "ruolo": "D",
-   "pct": 50,
+   "pct": 30,
    "titolare": false,
    "incerto": true
   },
@@ -2827,9 +2782,9 @@
    "nome": "Njie",
    "squadra": "Fiorentina",
    "ruolo": "C",
-   "pct": 55,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "6831": {
    "id": 6831,
@@ -2935,7 +2890,7 @@
    "nome": "Dominguez B.",
    "squadra": "Sassuolo",
    "ruolo": "C",
-   "pct": 55,
+   "pct": 40,
    "titolare": false,
    "incerto": true
   },
@@ -2945,7 +2900,7 @@
    "squadra": "Sassuolo",
    "ruolo": "D",
    "pct": 60,
-   "titolare": true,
+   "titolare": false,
    "incerto": true
   },
   "6898": {
@@ -3007,7 +2962,7 @@
    "nome": "Solet",
    "squadra": "Udinese",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3034,7 +2989,7 @@
    "nome": "Otoa",
    "squadra": "Genoa",
    "ruolo": "D",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3052,8 +3007,8 @@
    "nome": "Candè",
    "squadra": "Sassuolo",
    "ruolo": "D",
-   "pct": 60,
-   "titolare": true,
+   "pct": 35,
+   "titolare": false,
    "incerto": true
   },
   "6989": {
@@ -3097,7 +3052,7 @@
    "nome": "Provstgaard",
    "squadra": "Lazio",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3124,7 +3079,7 @@
    "nome": "Pellegrino M.",
    "squadra": "Fiorentina",
    "ruolo": "A",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3133,7 +3088,7 @@
    "nome": "Bakola",
    "squadra": "Sassuolo",
    "ruolo": "C",
-   "pct": 50,
+   "pct": 55,
    "titolare": false,
    "incerto": true
   },
@@ -3151,7 +3106,7 @@
    "nome": "Cacciamani",
    "squadra": "Torino",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3178,7 +3133,7 @@
    "nome": "Sucic P.",
    "squadra": "Inter",
    "ruolo": "C",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3187,8 +3142,8 @@
    "nome": "Esposito F.P.",
    "squadra": "Inter",
    "ruolo": "A",
-   "pct": 60,
-   "titolare": true,
+   "pct": 55,
+   "titolare": false,
    "incerto": true
   },
   "7078": {
@@ -3196,7 +3151,7 @@
    "nome": "Mastantuono",
    "squadra": "Fiorentina",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3214,7 +3169,7 @@
    "nome": "Lang",
    "squadra": "Napoli",
    "ruolo": "A",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3241,7 +3196,7 @@
    "nome": "Addai",
    "squadra": "Como",
    "ruolo": "C",
-   "pct": 25,
+   "pct": 20,
    "titolare": false,
    "incerto": true
   },
@@ -3250,7 +3205,7 @@
    "nome": "Floriani Mussolini",
    "squadra": "Lazio",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3322,9 +3277,9 @@
    "nome": "Joao Mario",
    "squadra": "Fiorentina",
    "ruolo": "D",
-   "pct": 60,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "7181": {
    "id": 7181,
@@ -3349,7 +3304,7 @@
    "nome": "Aboukhlal",
    "squadra": "Torino",
    "ruolo": "C",
-   "pct": 50,
+   "pct": 55,
    "titolare": false,
    "incerto": true
   },
@@ -3376,7 +3331,7 @@
    "nome": "Jashari",
    "squadra": "Milan",
    "ruolo": "C",
-   "pct": 70,
+   "pct": 90,
    "titolare": true,
    "incerto": false
   },
@@ -3619,8 +3574,8 @@
    "nome": "Obrador",
    "squadra": "Sassuolo",
    "ruolo": "D",
-   "pct": 60,
-   "titolare": true,
+   "pct": 55,
+   "titolare": false,
    "incerto": true
   },
   "7332": {
@@ -3628,7 +3583,7 @@
    "nome": "Bijlow",
    "squadra": "Genoa",
    "ruolo": "P",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3673,9 +3628,9 @@
    "nome": "Bowie",
    "squadra": "Sassuolo",
    "ruolo": "A",
-   "pct": 60,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "7349": {
    "id": 7349,
@@ -3782,7 +3737,7 @@
    "squadra": "Udinese",
    "ruolo": "C",
    "pct": 60,
-   "titolare": true,
+   "titolare": false,
    "incerto": true
   },
   "7436": {
@@ -3979,18 +3934,18 @@
    "nome": "Diawara S.",
    "squadra": "Milan",
    "ruolo": "D",
-   "pct": 55,
+   "pct": 80,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "7526": {
    "id": 7526,
    "nome": "Comert",
    "squadra": "Torino",
    "ruolo": "D",
-   "pct": 80,
-   "titolare": true,
-   "incerto": false
+   "pct": 50,
+   "titolare": false,
+   "incerto": true
   },
   "7528": {
    "id": 7528,
@@ -4051,9 +4006,9 @@
    "nome": "Mitaj",
    "squadra": "Genoa",
    "ruolo": "D",
-   "pct": 40,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "7538": {
    "id": 7538,
@@ -4222,7 +4177,7 @@
    "nome": "Osmajic",
    "squadra": "Genoa",
    "ruolo": "A",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -4249,9 +4204,9 @@
    "nome": "Wiafe",
    "squadra": "Genoa",
    "ruolo": "C",
-   "pct": 60,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "7611": {
    "id": 7611,
@@ -4331,7 +4286,7 @@
    "squadra": "Fiorentina",
    "ruolo": "C",
    "pct": 55,
-   "titolare": true,
+   "titolare": false,
    "incerto": true
   },
   "7628": {
@@ -4426,270 +4381,6 @@
   }
  },
  "ballottaggi": [
-  [
-   {
-    "id": 5751,
-    "nome": "Patterson",
-    "pct": 55
-   },
-   {
-    "id": 7069,
-    "nome": "Fortini",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 6170,
-    "nome": "Gineitis",
-    "pct": 55
-   },
-   {
-    "id": 7624,
-    "nome": "Braganca",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 6319,
-    "nome": "Leite",
-    "pct": 55
-   },
-   {
-    "id": 6320,
-    "nome": "Doekhi",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 6556,
-    "nome": "Noslin",
-    "pct": 55
-   },
-   {
-    "id": 2038,
-    "nome": "Pinamonti",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 5877,
-    "nome": "Carlos Augusto",
-    "pct": 60
-   },
-   {
-    "id": 4177,
-    "nome": "Pavard",
-    "pct": 40
-   }
-  ],
-  [
-   {
-    "id": 6274,
-    "nome": "Diouf",
-    "pct": 55
-   },
-   {
-    "id": 5982,
-    "nome": "Spence",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 5172,
-    "nome": "Jones C.",
-    "pct": 55
-   },
-   {
-    "id": 152,
-    "nome": "Zielinski",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 7071,
-    "nome": "Esposito F.P.",
-    "pct": 60
-   },
-   {
-    "id": 4871,
-    "nome": "Thuram",
-    "pct": 40
-   }
-  ],
-  [
-   {
-    "id": 5791,
-    "nome": "Frendrup",
-    "pct": 55
-   },
-   {
-    "id": 7341,
-    "nome": "Amorim",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 795,
-    "nome": "El Shaarawy",
-    "pct": 60
-   },
-   {
-    "id": 6164,
-    "nome": "Vitinha O.",
-    "pct": 40
-   }
-  ],
-  [
-   {
-    "id": 2404,
-    "nome": "Alaba",
-    "pct": 55
-   },
-   {
-    "id": 4994,
-    "nome": "Vojvoda",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 7418,
-    "nome": "Chakvetadze",
-    "pct": 60
-   },
-   {
-    "id": 7161,
-    "nome": "Bayo V.",
-    "pct": 40
-   }
-  ],
-  [
-   {
-    "id": 7175,
-    "nome": "Joao Mario",
-    "pct": 60
-   },
-   {
-    "id": 7294,
-    "nome": "Valdepenas",
-    "pct": 40
-   }
-  ],
-  [
-   {
-    "id": 6827,
-    "nome": "Njie",
-    "pct": 55
-   },
-   {
-    "id": 7623,
-    "nome": "Gnonto",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 7625,
-    "nome": "Goncalves P.",
-    "pct": 55
-   },
-   {
-    "id": 4947,
-    "nome": "Brescianini",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 6985,
-    "nome": "Candè",
-    "pct": 60
-   },
-   {
-    "id": 4147,
-    "nome": "Caleta-Car",
-    "pct": 40
-   }
-  ],
-  [
-   {
-    "id": 6896,
-    "nome": "Van Der Brempt",
-    "pct": 60
-   },
-   {
-    "id": 7573,
-    "nome": "Cinquegrano",
-    "pct": 40
-   }
-  ],
-  [
-   {
-    "id": 7329,
-    "nome": "Obrador",
-    "pct": 60
-   },
-   {
-    "id": 5851,
-    "nome": "Doig",
-    "pct": 40
-   }
-  ],
-  [
-   {
-    "id": 6202,
-    "nome": "Beukema",
-    "pct": 60
-   },
-   {
-    "id": 6809,
-    "nome": "Marianucci",
-    "pct": 40
-   }
-  ],
-  [
-   {
-    "id": 536,
-    "nome": "Politano",
-    "pct": 55
-   },
-   {
-    "id": 7563,
-    "nome": "Favasuli",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 1852,
-    "nome": "Spinazzola",
-    "pct": 55
-   },
-   {
-    "id": 5840,
-    "nome": "Olivera",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 6052,
-    "nome": "Hojlund",
-    "pct": 65
-   },
-   {
-    "id": 6215,
-    "nome": "Lucca",
-    "pct": 35
-   }
-  ],
   [
    {
     "id": 2296,
@@ -4800,42 +4491,6 @@
   ],
   [
    {
-    "id": 4911,
-    "nome": "Douglas Luiz",
-    "pct": 60
-   },
-   {
-    "id": 5680,
-    "nome": "Sarr P.",
-    "pct": 40
-   }
-  ],
-  [
-   {
-    "id": 5761,
-    "nome": "Zhegrova",
-    "pct": 55
-   },
-   {
-    "id": 6884,
-    "nome": "Conceicao",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 4976,
-    "nome": "Kalulu",
-    "pct": 55
-   },
-   {
-    "id": 6039,
-    "nome": "Cabal",
-    "pct": 45
-   }
-  ],
-  [
-   {
     "id": 6632,
     "nome": "Gaspar K.",
     "pct": 55
@@ -4929,42 +4584,6 @@
     "nome": "Mendy P.",
     "pct": 45
    }
-  ],
-  [
-   {
-    "id": 5833,
-    "nome": "Gila",
-    "pct": 60
-   },
-   {
-    "id": 4751,
-    "nome": "Tomori",
-    "pct": 40
-   }
-  ],
-  [
-   {
-    "id": 7525,
-    "nome": "Diawara S.",
-    "pct": 55
-   },
-   {
-    "id": 5273,
-    "nome": "Estupinan",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 6397,
-    "nome": "Ramos G.",
-    "pct": 60
-   },
-   {
-    "id": 6618,
-    "nome": "Cissè A.",
-    "pct": 40
-   }
   ]
  ],
  "indisponibili": {
@@ -5021,7 +4640,7 @@
   "2606": {
    "id": 2606,
    "tipo": "infortunato",
-   "nota": "risentimento muscolare alla coscia, da valutare contro il Cagliari"
+   "nota": "risentimento muscolare alla coscia, out contro il Cagliari"
   },
   "2724": {
    "id": 2724,
@@ -5108,6 +4727,16 @@
    "tipo": "infortunato",
    "nota": "distrazione di basso grado agli adduttori della coscia sinistra, tentativo rientro dalla seconda metà di dicembre"
   },
+  "5022": {
+   "id": 5022,
+   "tipo": "infortunato",
+   "nota": "noie fisiche, assente contro il Cagliari"
+  },
+  "5116": {
+   "id": 5116,
+   "tipo": "infortunato",
+   "nota": "contusione alla coscia, in tribuna contro il Genoa"
+  },
   "5449": {
    "id": 5449,
    "tipo": "infortunato",
@@ -5166,7 +4795,7 @@
   "6145": {
    "id": 6145,
    "tipo": "infortunato",
-   "nota": "noie fisiche, da valutare per Roma"
+   "nota": "noie fisiche, assente per Roma"
   },
   "6219": {
    "id": 6219,
@@ -5183,11 +4812,6 @@
    "tipo": "infortunato",
    "nota": "noie muscolari al polpaccio, out contro la Roma"
   },
-  "6397": {
-   "id": 6397,
-   "tipo": "dubbio",
-   "nota": "forte contusione alla tibia, in dubbio dal 1' a Cagliari"
-  },
   "6410": {
    "id": 6410,
    "tipo": "infortunato",
@@ -5200,8 +4824,8 @@
   },
   "6496": {
    "id": 6496,
-   "tipo": "dubbio",
-   "nota": "peritendinite alla gamba destra, in dubbio contro il Cagliari"
+   "tipo": "infortunato",
+   "nota": "peritendinite alla gamba destra, assente contro il Cagliari"
   },
   "6549": {
    "id": 6549,
@@ -5247,11 +4871,6 @@
    "id": 6986,
    "tipo": "infortunato",
    "nota": "lesione di secondo grado dell'adduttore, rientro dalla seconda metà di dicembre"
-  },
-  "7127": {
-   "id": 7127,
-   "tipo": "dubbio",
-   "nota": "problema muscolare, da valutare convocazione contro la Juve"
   },
   "7129": {
    "id": 7129,
