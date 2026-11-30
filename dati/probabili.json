@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato": "2026-11-29T15:57:24.989Z",
+ "generato": "2026-11-30T19:53:32.381Z",
  "fonte": "https://www.fantacalcio.it/probabili-formazioni-serie-a",
  "giornata": 13,
  "giornateDiscordi": [
@@ -213,7 +213,7 @@
    "stadio": "Sardegna Arena"
   },
   "Milan": {
-   "modulo": "4-4-1-1",
+   "modulo": "3-5-1-1",
    "inCasa": false,
    "avversario": "Cagliari",
    "data": "lunedì 30 novembre, 20:45",
@@ -235,7 +235,7 @@
    "nome": "Sportiello",
    "squadra": "Atalanta",
    "ruolo": "P",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -334,9 +334,9 @@
    "nome": "Dybala",
    "squadra": "Roma",
    "ruolo": "A",
-   "pct": 70,
-   "titolare": true,
-   "incerto": false
+   "pct": 55,
+   "titolare": false,
+   "incerto": true
   },
   "333": {
    "id": 333,
@@ -388,9 +388,9 @@
    "nome": "Zappacosta",
    "squadra": "Atalanta",
    "ruolo": "D",
-   "pct": 60,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "608": {
    "id": 608,
@@ -424,7 +424,7 @@
    "nome": "Cristante",
    "squadra": "Roma",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -469,7 +469,7 @@
    "nome": "Kessiè",
    "squadra": "Atalanta",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -496,9 +496,9 @@
    "nome": "Deiola",
    "squadra": "Cagliari",
    "ruolo": "C",
-   "pct": 90,
-   "titolare": true,
-   "incerto": false
+   "pct": 60,
+   "titolare": false,
+   "incerto": true
   },
   "1926": {
    "id": 1926,
@@ -550,9 +550,9 @@
    "nome": "Pasalic",
    "squadra": "Atalanta",
    "ruolo": "C",
-   "pct": 60,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "2103": {
    "id": 2103,
@@ -577,7 +577,7 @@
    "nome": "Falcone",
    "squadra": "Lecce",
    "ruolo": "P",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -632,7 +632,7 @@
    "squadra": "Roma",
    "ruolo": "D",
    "pct": 55,
-   "titolare": true,
+   "titolare": false,
    "incerto": true
   },
   "2379": {
@@ -640,7 +640,7 @@
    "nome": "Rabiot",
    "squadra": "Milan",
    "ruolo": "C",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -658,7 +658,7 @@
    "nome": "Pulisic",
    "squadra": "Milan",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -712,9 +712,9 @@
    "nome": "Kolasinac",
    "squadra": "Atalanta",
    "ruolo": "D",
-   "pct": 80,
-   "titolare": true,
-   "incerto": false
+   "pct": 60,
+   "titolare": false,
+   "incerto": true
   },
   "2728": {
    "id": 2728,
@@ -730,7 +730,7 @@
    "nome": "Pessina",
    "squadra": "Monza",
    "ruolo": "C",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -766,7 +766,7 @@
    "nome": "Bremer",
    "squadra": "Juventus",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -869,15 +869,6 @@
    "titolare": false,
    "incerto": true
   },
-  "4210": {
-   "id": 4210,
-   "nome": "Mina",
-   "squadra": "Cagliari",
-   "ruolo": "D",
-   "pct": 40,
-   "titolare": false,
-   "incerto": true
-  },
   "4220": {
    "id": 4220,
    "nome": "Zambo Anguissa",
@@ -901,9 +892,9 @@
    "nome": "Winks",
    "squadra": "Cagliari",
    "ruolo": "C",
-   "pct": 55,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "4263": {
    "id": 4263,
@@ -919,7 +910,7 @@
    "nome": "Maignan",
    "squadra": "Milan",
    "ruolo": "P",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -928,7 +919,7 @@
    "nome": "Ndicka",
    "squadra": "Roma",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -955,7 +946,7 @@
    "nome": "Caprile",
    "squadra": "Cagliari",
    "ruolo": "P",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -965,15 +956,6 @@
    "squadra": "Atalanta",
    "ruolo": "C",
    "pct": 55,
-   "titolare": false,
-   "incerto": true
-  },
-  "4371": {
-   "id": 4371,
-   "nome": "Raspadori",
-   "squadra": "Atalanta",
-   "ruolo": "A",
-   "pct": 60,
    "titolare": false,
    "incerto": true
   },
@@ -1081,7 +1063,7 @@
    "nome": "Elmas",
    "squadra": "Atalanta",
    "ruolo": "C",
-   "pct": 85,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1090,16 +1072,16 @@
    "nome": "Thiam",
    "squadra": "Monza",
    "ruolo": "P",
-   "pct": 60,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "4502": {
    "id": 4502,
    "nome": "Gallo",
    "squadra": "Lecce",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1108,7 +1090,7 @@
    "nome": "Celik",
    "squadra": "Juventus",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1117,9 +1099,9 @@
    "nome": "Balerdi",
    "squadra": "Roma",
    "ruolo": "D",
-   "pct": 35,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "4751": {
    "id": 4751,
@@ -1144,7 +1126,7 @@
    "nome": "Hermoso",
    "squadra": "Roma",
    "ruolo": "D",
-   "pct": 75,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1171,7 +1153,7 @@
    "nome": "Adopo",
    "squadra": "Cagliari",
    "ruolo": "C",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1189,7 +1171,7 @@
    "nome": "Bellanova",
    "squadra": "Atalanta",
    "ruolo": "D",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1198,7 +1180,7 @@
    "nome": "Maldini",
    "squadra": "Cagliari",
    "ruolo": "A",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1207,18 +1189,18 @@
    "nome": "Douglas Luiz",
    "squadra": "Juventus",
    "ruolo": "C",
-   "pct": 75,
-   "titolare": true,
-   "incerto": false
+   "pct": 50,
+   "titolare": false,
+   "incerto": true
   },
   "4925": {
    "id": 4925,
    "nome": "Carboni A.",
    "squadra": "Monza",
    "ruolo": "D",
-   "pct": 55,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "4930": {
    "id": 4930,
@@ -1261,7 +1243,7 @@
    "nome": "Vicario",
    "squadra": "Juventus",
    "ruolo": "P",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1279,7 +1261,7 @@
    "nome": "McKennie",
    "squadra": "Juventus",
    "ruolo": "C",
-   "pct": 85,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1288,7 +1270,7 @@
    "nome": "Kalulu",
    "squadra": "Juventus",
    "ruolo": "D",
-   "pct": 75,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1315,7 +1297,7 @@
    "nome": "Geubbels",
    "squadra": "Lecce",
    "ruolo": "A",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1360,16 +1342,16 @@
    "nome": "Estupinan",
    "squadra": "Milan",
    "ruolo": "D",
-   "pct": 85,
-   "titolare": true,
-   "incerto": false
+   "pct": 60,
+   "titolare": false,
+   "incerto": true
   },
   "5295": {
    "id": 5295,
    "nome": "Musah",
    "squadra": "Milan",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1406,7 +1388,7 @@
    "squadra": "Cagliari",
    "ruolo": "A",
    "pct": 55,
-   "titolare": true,
+   "titolare": false,
    "incerto": true
   },
   "5365": {
@@ -1432,9 +1414,9 @@
    "nome": "Zalewski",
    "squadra": "Atalanta",
    "ruolo": "C",
-   "pct": 55,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "5424": {
    "id": 5424,
@@ -1468,9 +1450,9 @@
    "nome": "Maleh",
    "squadra": "Lecce",
    "ruolo": "C",
-   "pct": 90,
-   "titolare": true,
-   "incerto": false
+   "pct": 60,
+   "titolare": false,
+   "incerto": true
   },
   "5462": {
    "id": 5462,
@@ -1513,7 +1495,7 @@
    "nome": "Coulibaly L.",
    "squadra": "Lecce",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1540,7 +1522,7 @@
    "nome": "Cambiaso",
    "squadra": "Juventus",
    "ruolo": "D",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1549,7 +1531,7 @@
    "nome": "Scalvini",
    "squadra": "Atalanta",
    "ruolo": "D",
-   "pct": 65,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1576,7 +1558,7 @@
    "nome": "Da Cunha",
    "squadra": "Como",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1585,7 +1567,7 @@
    "nome": "Malen",
    "squadra": "Roma",
    "ruolo": "A",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1594,18 +1576,18 @@
    "nome": "Konè M.",
    "squadra": "Roma",
    "ruolo": "C",
-   "pct": 60,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "5641": {
    "id": 5641,
    "nome": "Chalobah T.",
    "squadra": "Como",
    "ruolo": "D",
-   "pct": 60,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "5674": {
    "id": 5674,
@@ -1630,16 +1612,16 @@
    "nome": "Sarr P.",
    "squadra": "Juventus",
    "ruolo": "C",
-   "pct": 50,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "5685": {
    "id": 5685,
    "nome": "Koopmeiners",
    "squadra": "Juventus",
    "ruolo": "C",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1675,7 +1657,7 @@
    "nome": "Obert",
    "squadra": "Cagliari",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1684,7 +1666,7 @@
    "nome": "Soulè",
    "squadra": "Roma",
    "ruolo": "A",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1702,7 +1684,7 @@
    "nome": "De Winter",
    "squadra": "Milan",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1757,7 +1739,7 @@
    "squadra": "Atalanta",
    "ruolo": "C",
    "pct": 60,
-   "titolare": true,
+   "titolare": false,
    "incerto": true
   },
   "5800": {
@@ -1792,7 +1774,7 @@
    "nome": "Gila",
    "squadra": "Milan",
    "ruolo": "D",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1801,7 +1783,7 @@
    "nome": "Birindelli",
    "squadra": "Monza",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1819,7 +1801,7 @@
    "nome": "Svilar",
    "squadra": "Roma",
    "ruolo": "P",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1900,9 +1882,9 @@
    "nome": "Mota",
    "squadra": "Monza",
    "ruolo": "A",
-   "pct": 60,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "5885": {
    "id": 5885,
@@ -1945,7 +1927,7 @@
    "nome": "Kolo Muani",
    "squadra": "Juventus",
    "ruolo": "A",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -1972,7 +1954,7 @@
    "nome": "De Ketelaere",
    "squadra": "Atalanta",
    "ruolo": "A",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2008,9 +1990,9 @@
    "nome": "Berisha M.",
    "squadra": "Lecce",
    "ruolo": "C",
-   "pct": 20,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "6020": {
    "id": 6020,
@@ -2053,7 +2035,7 @@
    "nome": "Lucumì",
    "squadra": "Juventus",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2107,7 +2089,7 @@
    "nome": "Perrone",
    "squadra": "Como",
    "ruolo": "C",
-   "pct": 85,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2314,7 +2296,7 @@
    "nome": "Moreira",
    "squadra": "Milan",
    "ruolo": "C",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2323,7 +2305,7 @@
    "nome": "Ramos G.",
    "squadra": "Milan",
    "ruolo": "A",
-   "pct": 85,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2368,7 +2350,7 @@
    "nome": "Krstovic",
    "squadra": "Atalanta",
    "ruolo": "A",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2395,9 +2377,9 @@
    "nome": "Kristensen T.",
    "squadra": "Atalanta",
    "ruolo": "D",
-   "pct": 35,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "6495": {
    "id": 6495,
@@ -2467,7 +2449,7 @@
    "nome": "Goglichidze",
    "squadra": "Monza",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2503,9 +2485,9 @@
    "nome": "Akinsanmiro",
    "squadra": "Monza",
    "ruolo": "C",
-   "pct": 90,
-   "titolare": true,
-   "incerto": false
+   "pct": 60,
+   "titolare": false,
+   "incerto": true
   },
   "6618": {
    "id": 6618,
@@ -2539,9 +2521,9 @@
    "nome": "Gaspar K.",
    "squadra": "Lecce",
    "ruolo": "D",
-   "pct": 55,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "6638": {
    "id": 6638,
@@ -2657,7 +2639,7 @@
    "squadra": "Como",
    "ruolo": "C",
    "pct": 55,
-   "titolare": true,
+   "titolare": false,
    "incerto": true
   },
   "6680": {
@@ -2692,7 +2674,7 @@
    "nome": "Couto",
    "squadra": "Como",
    "ruolo": "D",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2701,7 +2683,7 @@
    "nome": "Woltemade",
    "squadra": "Juventus",
    "ruolo": "A",
-   "pct": 85,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2746,9 +2728,9 @@
    "nome": "Fadera",
    "squadra": "Cagliari",
    "ruolo": "C",
-   "pct": 60,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "6821": {
    "id": 6821,
@@ -2818,16 +2800,16 @@
    "nome": "Valle",
    "squadra": "Como",
    "ruolo": "D",
-   "pct": 55,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "6869": {
    "id": 6869,
    "nome": "Ramon",
    "squadra": "Como",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2836,7 +2818,7 @@
    "nome": "Paz N.",
    "squadra": "Como",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -2971,7 +2953,7 @@
    "nome": "Butez",
    "squadra": "Como",
    "ruolo": "P",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3011,21 +2993,12 @@
    "titolare": false,
    "incerto": true
   },
-  "6989": {
-   "id": 6989,
-   "nome": "Tiago Gabriel",
-   "squadra": "Lecce",
-   "ruolo": "D",
-   "pct": 90,
-   "titolare": true,
-   "incerto": false
-  },
   "6990": {
    "id": 6990,
    "nome": "Veiga D.",
    "squadra": "Lecce",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3043,9 +3016,9 @@
    "nome": "N'Dri",
    "squadra": "Lecce",
    "ruolo": "A",
-   "pct": 80,
-   "titolare": true,
-   "incerto": false
+   "pct": 55,
+   "titolare": false,
+   "incerto": true
   },
   "7012": {
    "id": 7012,
@@ -3070,7 +3043,7 @@
    "nome": "Douvikas",
    "squadra": "Como",
    "ruolo": "A",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3187,7 +3160,7 @@
    "nome": "Baturina",
    "squadra": "Como",
    "ruolo": "C",
-   "pct": 70,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3286,7 +3259,7 @@
    "nome": "Wesley",
    "squadra": "Roma",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3331,7 +3304,7 @@
    "nome": "Jashari",
    "squadra": "Milan",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3394,7 +3367,7 @@
    "nome": "Kouadio",
    "squadra": "Monza",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3403,9 +3376,9 @@
    "nome": "Siebert",
    "squadra": "Lecce",
    "ruolo": "D",
-   "pct": 55,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "7248": {
    "id": 7248,
@@ -3457,7 +3430,7 @@
    "nome": "Rodriguez Ju.",
    "squadra": "Cagliari",
    "ruolo": "D",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3466,7 +3439,7 @@
    "nome": "Zè Pedro",
    "squadra": "Cagliari",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3511,7 +3484,7 @@
    "nome": "Romano",
    "squadra": "Cagliari",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3556,7 +3529,7 @@
    "nome": "Ngom",
    "squadra": "Lecce",
    "ruolo": "C",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3664,9 +3637,9 @@
    "nome": "Mendy P.",
    "squadra": "Cagliari",
    "ruolo": "A",
-   "pct": 60,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "7390": {
    "id": 7390,
@@ -3709,9 +3682,9 @@
    "nome": "Milla",
    "squadra": "Como",
    "ruolo": "C",
-   "pct": 60,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "7413": {
    "id": 7413,
@@ -3871,9 +3844,9 @@
    "nome": "Colombo L.",
    "squadra": "Monza",
    "ruolo": "C",
-   "pct": 60,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "7481": {
    "id": 7481,
@@ -3916,7 +3889,7 @@
    "nome": "Mangas",
    "squadra": "Monza",
    "ruolo": "D",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3925,7 +3898,7 @@
    "nome": "Varela G.",
    "squadra": "Monza",
    "ruolo": "A",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3934,7 +3907,7 @@
    "nome": "Diawara S.",
    "squadra": "Milan",
    "ruolo": "D",
-   "pct": 80,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -3970,9 +3943,9 @@
    "nome": "Kofler",
    "squadra": "Cagliari",
    "ruolo": "D",
-   "pct": 60,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "7534": {
    "id": 7534,
@@ -4033,7 +4006,7 @@
    "nome": "Robinson J.",
    "squadra": "Monza",
    "ruolo": "A",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -4078,9 +4051,9 @@
    "nome": "Mora",
    "squadra": "Roma",
    "ruolo": "C",
-   "pct": 60,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "7560": {
    "id": 7560,
@@ -4133,7 +4106,7 @@
    "squadra": "Monza",
    "ruolo": "C",
    "pct": 55,
-   "titolare": true,
+   "titolare": false,
    "incerto": true
   },
   "7575": {
@@ -4168,9 +4141,9 @@
    "nome": "Lulli",
    "squadra": "Roma",
    "ruolo": "D",
-   "pct": 55,
+   "pct": 100,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "7600": {
    "id": 7600,
@@ -4186,7 +4159,7 @@
    "nome": "Fatah",
    "squadra": "Lecce",
    "ruolo": "A",
-   "pct": 90,
+   "pct": 100,
    "titolare": true,
    "incerto": false
   },
@@ -4231,18 +4204,18 @@
    "nome": "Hutchinson",
    "squadra": "Milan",
    "ruolo": "C",
-   "pct": 60,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "7619": {
    "id": 7619,
    "nome": "Monteiro J.",
    "squadra": "Lecce",
    "ruolo": "C",
-   "pct": 55,
-   "titolare": false,
-   "incerto": true
+   "pct": 100,
+   "titolare": true,
+   "incerto": false
   },
   "7620": {
    "id": 7620,
@@ -4352,24 +4325,6 @@
    "titolare": false,
    "incerto": true
   },
-  "7654": {
-   "id": 7654,
-   "nome": "Plaia",
-   "squadra": "Atalanta",
-   "ruolo": "D",
-   "pct": 10,
-   "titolare": false,
-   "incerto": true
-  },
-  "7655": {
-   "id": 7655,
-   "nome": "Idele",
-   "squadra": "Atalanta",
-   "ruolo": "D",
-   "pct": 10,
-   "titolare": false,
-   "incerto": true
-  },
   "7662": {
    "id": 7662,
    "nome": "Grandu",
@@ -4380,212 +4335,7 @@
    "incerto": true
   }
  },
- "ballottaggi": [
-  [
-   {
-    "id": 2296,
-    "nome": "Mancini",
-    "pct": 55
-   },
-   {
-    "id": 6631,
-    "nome": "Ghilardi",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 7599,
-    "nome": "Lulli",
-    "pct": 55
-   },
-   {
-    "id": 4998,
-    "nome": "Molina N.",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 5589,
-    "nome": "Konè M.",
-    "pct": 60
-   },
-   {
-    "id": 6190,
-    "nome": "Pisilli",
-    "pct": 40
-   }
-  ],
-  [
-   {
-    "id": 4485,
-    "nome": "Thiam",
-    "pct": 60
-   },
-   {
-    "id": 7301,
-    "nome": "Tornqvist",
-    "pct": 40
-   }
-  ],
-  [
-   {
-    "id": 4925,
-    "nome": "Carboni A.",
-    "pct": 55
-   },
-   {
-    "id": 6659,
-    "nome": "Lucchesi",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 7574,
-    "nome": "Foe Ondoa",
-    "pct": 55
-   },
-   {
-    "id": 7477,
-    "nome": "Colombo L.",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 5641,
-    "nome": "Chalobah T.",
-    "pct": 60
-   },
-   {
-    "id": 6893,
-    "nome": "Kempf",
-    "pct": 40
-   }
-  ],
-  [
-   {
-    "id": 6867,
-    "nome": "Valle",
-    "pct": 55
-   },
-   {
-    "id": 7414,
-    "nome": "Kaiki",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 6678,
-    "nome": "Liberali",
-    "pct": 55
-   },
-   {
-    "id": 6967,
-    "nome": "Diao",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 6632,
-    "nome": "Gaspar K.",
-    "pct": 55
-   },
-   {
-    "id": 7240,
-    "nome": "Siebert",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 5526,
-    "nome": "Scalvini",
-    "pct": 65
-   },
-   {
-    "id": 6485,
-    "nome": "Kristensen T.",
-    "pct": 35
-   }
-  ],
-  [
-   {
-    "id": 554,
-    "nome": "Zappacosta",
-    "pct": 60
-   },
-   {
-    "id": 7219,
-    "nome": "Bernasconi",
-    "pct": 40
-   }
-  ],
-  [
-   {
-    "id": 5792,
-    "nome": "Ederson D.S.",
-    "pct": 60
-   },
-   {
-    "id": 4364,
-    "nome": "Gaetano",
-    "pct": 40
-   }
-  ],
-  [
-   {
-    "id": 5422,
-    "nome": "Zalewski",
-    "pct": 55
-   },
-   {
-    "id": 6844,
-    "nome": "Rowe",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 7532,
-    "nome": "Kofler",
-    "pct": 60
-   },
-   {
-    "id": 4210,
-    "nome": "Mina",
-    "pct": 40
-   }
-  ],
-  [
-   {
-    "id": 4260,
-    "nome": "Winks",
-    "pct": 55
-   },
-   {
-    "id": 6010,
-    "nome": "Fazzini",
-    "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 5336,
-    "nome": "Nzola",
-    "pct": 55
-   },
-   {
-    "id": 7374,
-    "nome": "Mendy P.",
-    "pct": 45
-   }
-  ]
- ],
+ "ballottaggi": [],
  "indisponibili": {
   "487": {
    "id": 487,
@@ -4672,6 +4422,11 @@
    "tipo": "infortunato",
    "nota": "problema alla caviglia sinistra, recuperabile da metà dicembre"
   },
+  "4371": {
+   "id": 4371,
+   "tipo": "infortunato",
+   "nota": "Problema muscolare, out con il Lecce"
+  },
   "4401": {
    "id": 4401,
    "tipo": "infortunato",
@@ -4686,11 +4441,6 @@
    "id": 4664,
    "tipo": "infortunato",
    "nota": "lesione distrattiva di medio grado del retto femorale destro, rientro dalla fine di novembre"
-  },
-  "4705": {
-   "id": 4705,
-   "tipo": "dubbio",
-   "nota": "fastidio alla caviglia, in leggero dubbio contro il Monza"
   },
   "4734": {
    "id": 4734,
