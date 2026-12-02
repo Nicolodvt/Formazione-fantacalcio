@@ -986,6 +986,88 @@
     "data": "2026-11-21",
     "ora": "18:00"
    }
+  ],
+  "13": [
+   {
+    "casa": "Lecce",
+    "trasferta": "Atalanta",
+    "golCasa": 1,
+    "golTrasferta": 2,
+    "data": "2026-11-30",
+    "ora": "18:30"
+   },
+   {
+    "casa": "Venezia",
+    "trasferta": "Bologna",
+    "golCasa": 0,
+    "golTrasferta": 0,
+    "data": "2026-11-27",
+    "ora": "20:45"
+   },
+   {
+    "casa": "Cagliari",
+    "trasferta": "Milan",
+    "golCasa": 0,
+    "golTrasferta": 1,
+    "data": "2026-11-30",
+    "ora": "20:45"
+   },
+   {
+    "casa": "Como",
+    "trasferta": "Juventus",
+    "golCasa": 3,
+    "golTrasferta": 0,
+    "data": "2026-11-29",
+    "ora": "20:45"
+   },
+   {
+    "casa": "Udinese",
+    "trasferta": "Fiorentina",
+    "golCasa": 1,
+    "golTrasferta": 0,
+    "data": "2026-11-29",
+    "ora": "12:30"
+   },
+   {
+    "casa": "Frosinone",
+    "trasferta": "Parma",
+    "golCasa": 3,
+    "golTrasferta": 0,
+    "data": "2026-11-28",
+    "ora": "15:00"
+   },
+   {
+    "casa": "Inter",
+    "trasferta": "Genoa",
+    "golCasa": 4,
+    "golTrasferta": 0,
+    "data": "2026-11-28",
+    "ora": "20:45"
+   },
+   {
+    "casa": "Torino",
+    "trasferta": "Lazio",
+    "golCasa": 1,
+    "golTrasferta": 2,
+    "data": "2026-11-28",
+    "ora": "18:00"
+   },
+   {
+    "casa": "Roma",
+    "trasferta": "Monza",
+    "golCasa": 4,
+    "golTrasferta": 0,
+    "data": "2026-11-29",
+    "ora": "18:00"
+   },
+   {
+    "casa": "Sassuolo",
+    "trasferta": "Napoli",
+    "golCasa": 0,
+    "golTrasferta": 0,
+    "data": "2026-11-29",
+    "ora": "15:00"
+   }
   ]
  }
 }
