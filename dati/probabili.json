@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generato": "2026-12-03T08:53:17.521Z",
+ "generato": "2026-12-04T06:36:43.974Z",
  "fonte": "https://www.fantacalcio.it/probabili-formazioni-serie-a",
  "giornata": 14,
  "giornateDiscordi": [
@@ -244,7 +244,7 @@
    "nome": "De Roon",
    "squadra": "Roma",
    "ruolo": "C",
-   "pct": 55,
+   "pct": 60,
    "titolare": false,
    "incerto": true
   },
@@ -577,7 +577,7 @@
    "nome": "Satalino",
    "squadra": "Sassuolo",
    "ruolo": "P",
-   "pct": 1,
+   "pct": 5,
    "titolare": false,
    "incerto": true
   },
@@ -820,9 +820,9 @@
    "nome": "Di Lorenzo",
    "squadra": "Napoli",
    "ruolo": "D",
-   "pct": 70,
-   "titolare": true,
-   "incerto": false
+   "pct": 60,
+   "titolare": false,
+   "incerto": true
   },
   "2832": {
    "id": 2832,
@@ -910,7 +910,7 @@
    "nome": "Gonzalez N.",
    "squadra": "Juventus",
    "ruolo": "C",
-   "pct": 50,
+   "pct": 55,
    "titolare": false,
    "incerto": true
   },
@@ -1135,7 +1135,7 @@
    "nome": "Celik",
    "squadra": "Juventus",
    "ruolo": "D",
-   "pct": 85,
+   "pct": 90,
    "titolare": true,
    "incerto": false
   },
@@ -1171,7 +1171,7 @@
    "nome": "Tomori",
    "squadra": "Milan",
    "ruolo": "D",
-   "pct": 60,
+   "pct": 50,
    "titolare": false,
    "incerto": true
   },
@@ -1201,15 +1201,6 @@
    "pct": 80,
    "titolare": true,
    "incerto": false
-  },
-  "4867": {
-   "id": 4867,
-   "nome": "Turati",
-   "squadra": "Sassuolo",
-   "ruolo": "P",
-   "pct": 5,
-   "titolare": false,
-   "incerto": true
   },
   "4870": {
    "id": 4870,
@@ -1324,7 +1315,7 @@
    "nome": "McKennie",
    "squadra": "Juventus",
    "ruolo": "C",
-   "pct": 90,
+   "pct": 75,
    "titolare": true,
    "incerto": false
   },
@@ -1333,9 +1324,9 @@
    "nome": "Kalulu",
    "squadra": "Juventus",
    "ruolo": "D",
-   "pct": 80,
+   "pct": 60,
    "titolare": true,
-   "incerto": false
+   "incerto": true
   },
   "4994": {
    "id": 4994,
@@ -1360,8 +1351,8 @@
    "nome": "Pavlovic",
    "squadra": "Milan",
    "ruolo": "D",
-   "pct": 50,
-   "titolare": false,
+   "pct": 60,
+   "titolare": true,
    "incerto": true
   },
   "5029": {
@@ -1667,7 +1658,7 @@
    "squadra": "Roma",
    "ruolo": "C",
    "pct": 55,
-   "titolare": true,
+   "titolare": false,
    "incerto": true
   },
   "5641": {
@@ -1702,7 +1693,7 @@
    "nome": "Sarr P.",
    "squadra": "Juventus",
    "ruolo": "C",
-   "pct": 55,
+   "pct": 60,
    "titolare": false,
    "incerto": true
   },
@@ -1711,7 +1702,7 @@
    "nome": "Koopmeiners",
    "squadra": "Juventus",
    "ruolo": "C",
-   "pct": 60,
+   "pct": 55,
    "titolare": true,
    "incerto": true
   },
@@ -1792,9 +1783,9 @@
    "nome": "Patterson",
    "squadra": "Torino",
    "ruolo": "D",
-   "pct": 80,
-   "titolare": true,
-   "incerto": false
+   "pct": 60,
+   "titolare": false,
+   "incerto": true
   },
   "5757": {
    "id": 5757,
@@ -1810,7 +1801,7 @@
    "nome": "Zhegrova",
    "squadra": "Juventus",
    "ruolo": "C",
-   "pct": 40,
+   "pct": 60,
    "titolare": false,
    "incerto": true
   },
@@ -1846,7 +1837,7 @@
    "nome": "Terracciano F.",
    "squadra": "Milan",
    "ruolo": "D",
-   "pct": 40,
+   "pct": 25,
    "titolare": false,
    "incerto": true
   },
@@ -1855,7 +1846,7 @@
    "nome": "Gatti",
    "squadra": "Juventus",
    "ruolo": "D",
-   "pct": 35,
+   "pct": 50,
    "titolare": false,
    "incerto": true
   },
@@ -2116,7 +2107,7 @@
    "nome": "Cabal",
    "squadra": "Juventus",
    "ruolo": "D",
-   "pct": 55,
+   "pct": 30,
    "titolare": false,
    "incerto": true
   },
@@ -2125,7 +2116,7 @@
    "nome": "Lucumì",
    "squadra": "Juventus",
    "ruolo": "D",
-   "pct": 85,
+   "pct": 80,
    "titolare": true,
    "incerto": false
   },
@@ -2206,8 +2197,8 @@
    "nome": "Pisilli",
    "squadra": "Roma",
    "ruolo": "C",
-   "pct": 60,
-   "titolare": false,
+   "pct": 55,
+   "titolare": true,
    "incerto": true
   },
   "6191": {
@@ -2224,9 +2215,9 @@
    "nome": "Beukema",
    "squadra": "Napoli",
    "ruolo": "D",
-   "pct": 55,
-   "titolare": false,
-   "incerto": true
+   "pct": 70,
+   "titolare": true,
+   "incerto": false
   },
   "6206": {
    "id": 6206,
@@ -2470,6 +2461,15 @@
    "pct": 90,
    "titolare": true,
    "incerto": false
+  },
+  "6496": {
+   "id": 6496,
+   "nome": "Bartesaghi",
+   "squadra": "Milan",
+   "ruolo": "D",
+   "pct": 40,
+   "titolare": false,
+   "incerto": true
   },
   "6503": {
    "id": 6503,
@@ -2845,8 +2845,8 @@
    "nome": "Ekhator",
    "squadra": "Juventus",
    "ruolo": "A",
-   "pct": 55,
-   "titolare": true,
+   "pct": 30,
+   "titolare": false,
    "incerto": true
   },
   "6826": {
@@ -2935,8 +2935,8 @@
    "nome": "Conceicao",
    "squadra": "Juventus",
    "ruolo": "C",
-   "pct": 60,
-   "titolare": false,
+   "pct": 55,
+   "titolare": true,
    "incerto": true
   },
   "6890": {
@@ -2971,7 +2971,7 @@
    "nome": "Dominguez B.",
    "squadra": "Sassuolo",
    "ruolo": "C",
-   "pct": 50,
+   "pct": 55,
    "titolare": false,
    "incerto": true
   },
@@ -3187,9 +3187,9 @@
    "nome": "Fortini",
    "squadra": "Torino",
    "ruolo": "D",
-   "pct": 60,
+   "pct": 70,
    "titolare": true,
-   "incerto": true
+   "incerto": false
   },
   "7070": {
    "id": 7070,
@@ -3376,7 +3376,7 @@
    "nome": "Ndiaye",
    "squadra": "Parma",
    "ruolo": "D",
-   "pct": 80,
+   "pct": 85,
    "titolare": true,
    "incerto": false
   },
@@ -3385,7 +3385,7 @@
    "nome": "Jashari",
    "squadra": "Milan",
    "ruolo": "C",
-   "pct": 55,
+   "pct": 60,
    "titolare": false,
    "incerto": true
   },
@@ -3423,6 +3423,15 @@
    "ruolo": "D",
    "pct": 55,
    "titolare": false,
+   "incerto": true
+  },
+  "7220": {
+   "id": 7220,
+   "nome": "Belghali",
+   "squadra": "Torino",
+   "ruolo": "D",
+   "pct": 55,
+   "titolare": true,
    "incerto": true
   },
   "7232": {
@@ -3583,7 +3592,7 @@
    "nome": "Gandelman",
    "squadra": "Lecce",
    "ruolo": "C",
-   "pct": 30,
+   "pct": 20,
    "titolare": false,
    "incerto": true
   },
@@ -3592,7 +3601,7 @@
    "nome": "Fofana Sa.",
    "squadra": "Lecce",
    "ruolo": "C",
-   "pct": 20,
+   "pct": 25,
    "titolare": false,
    "incerto": true
   },
@@ -3970,8 +3979,8 @@
    "nome": "Diawara S.",
    "squadra": "Milan",
    "ruolo": "D",
-   "pct": 55,
-   "titolare": true,
+   "pct": 60,
+   "titolare": false,
    "incerto": true
   },
   "7526": {
@@ -4024,7 +4033,7 @@
    "nome": "Diallo O.",
    "squadra": "Parma",
    "ruolo": "C",
-   "pct": 25,
+   "pct": 20,
    "titolare": false,
    "incerto": true
   },
@@ -4150,7 +4159,7 @@
    "nome": "Comotto",
    "squadra": "Milan",
    "ruolo": "C",
-   "pct": 30,
+   "pct": 25,
    "titolare": false,
    "incerto": true
   },
@@ -4159,7 +4168,7 @@
    "nome": "Cinquegrano",
    "squadra": "Sassuolo",
    "ruolo": "D",
-   "pct": 50,
+   "pct": 40,
    "titolare": false,
    "incerto": true
   },
@@ -4195,7 +4204,7 @@
    "nome": "Konate A.",
    "squadra": "Parma",
    "ruolo": "C",
-   "pct": 20,
+   "pct": 15,
    "titolare": false,
    "incerto": true
   },
@@ -4325,6 +4334,15 @@
    "titolare": true,
    "incerto": true
   },
+  "7626": {
+   "id": 7626,
+   "nome": "Pompei",
+   "squadra": "Atalanta",
+   "ruolo": "P",
+   "pct": 5,
+   "titolare": false,
+   "incerto": true
+  },
   "7628": {
    "id": 7628,
    "nome": "Sierro",
@@ -4384,7 +4402,7 @@
    "nome": "Sonzogni",
    "squadra": "Atalanta",
    "ruolo": "P",
-   "pct": 5,
+   "pct": 1,
    "titolare": false,
    "incerto": true
   },
@@ -4446,13 +4464,13 @@
   ],
   [
    {
-    "id": 5589,
-    "nome": "Konè M.",
+    "id": 6190,
+    "nome": "Pisilli",
     "pct": 55
    },
    {
-    "id": 6190,
-    "nome": "Pisilli",
+    "id": 22,
+    "nome": "De Roon",
     "pct": 45
    }
   ],
@@ -4614,18 +4632,6 @@
   ],
   [
    {
-    "id": 6638,
-    "nome": "Marin R.",
-    "pct": 60
-   },
-   {
-    "id": 6202,
-    "nome": "Beukema",
-    "pct": 40
-   }
-  ],
-  [
-   {
     "id": 1852,
     "nome": "Spinazzola",
     "pct": 60
@@ -4645,6 +4651,18 @@
    {
     "id": 2517,
     "nome": "De Bruyne",
+    "pct": 40
+   }
+  ],
+  [
+   {
+    "id": 6638,
+    "nome": "Marin R.",
+    "pct": 60
+   },
+   {
+    "id": 2816,
+    "nome": "Di Lorenzo",
     "pct": 40
    }
   ],
@@ -4710,6 +4728,18 @@
   ],
   [
    {
+    "id": 7220,
+    "nome": "Belghali",
+    "pct": 55
+   },
+   {
+    "id": 5751,
+    "nome": "Patterson",
+    "pct": 45
+   }
+  ],
+  [
+   {
     "id": 6170,
     "nome": "Gineitis",
     "pct": 55
@@ -4730,18 +4760,6 @@
     "id": 7624,
     "nome": "Braganca",
     "pct": 45
-   }
-  ],
-  [
-   {
-    "id": 7069,
-    "nome": "Fortini",
-    "pct": 60
-   },
-   {
-    "id": 7183,
-    "nome": "Aboukhlal",
-    "pct": 40
    }
   ],
   [
@@ -4806,26 +4824,38 @@
   ],
   [
    {
-    "id": 7436,
-    "nome": "Alajbegovic",
+    "id": 6884,
+    "nome": "Conceicao",
     "pct": 55
    },
    {
-    "id": 6884,
-    "nome": "Conceicao",
+    "id": 5761,
+    "nome": "Zhegrova",
     "pct": 45
    }
   ],
   [
    {
-    "id": 6822,
-    "nome": "Ekhator",
+    "id": 7436,
+    "nome": "Alajbegovic",
     "pct": 55
    },
    {
     "id": 2832,
     "nome": "Boga",
     "pct": 45
+   }
+  ],
+  [
+   {
+    "id": 4976,
+    "nome": "Kalulu",
+    "pct": 60
+   },
+   {
+    "id": 5520,
+    "nome": "Cambiaso",
+    "pct": 40
    }
   ],
   [
@@ -4866,13 +4896,13 @@
   ],
   [
    {
-    "id": 7525,
-    "nome": "Diawara S.",
+    "id": 5022,
+    "nome": "Pavlovic",
     "pct": 55
    },
    {
-    "id": 5022,
-    "nome": "Pavlovic",
+    "id": 7525,
+    "nome": "Diawara S.",
     "pct": 45
    }
   ],
@@ -5151,6 +5181,11 @@
    "tipo": "infortunato",
    "nota": "rottura del tendine del muscolo tensore della fascia lata dell'anca sinistra, ipotesi rientro da aprile"
   },
+  "4867": {
+   "id": 4867,
+   "tipo": "infortunato",
+   "nota": "problema fisico, da valutare"
+  },
   "4892": {
    "id": 4892,
    "tipo": "infortunato",
@@ -5171,11 +5206,6 @@
    "tipo": "infortunato",
    "nota": "distrazione di basso grado agli adduttori della coscia sinistra, tentativo rientro dalla seconda metà di dicembre"
   },
-  "5022": {
-   "id": 5022,
-   "tipo": "dubbio",
-   "nota": "noie fisiche, in dubbio contro il Parma"
-  },
   "5116": {
    "id": 5116,
    "tipo": "dubbio",
@@ -5184,7 +5214,7 @@
   "5449": {
    "id": 5449,
    "tipo": "infortunato",
-   "nota": "infortunio al legamento crociato, rientro da fine dicembre"
+   "nota": "infortunio al legamento crociato, rientro dalla seconda metà di dicembre"
   },
   "5562": {
    "id": 5562,
@@ -5209,7 +5239,7 @@
   "5637": {
    "id": 5637,
    "tipo": "infortunato",
-   "nota": "noie muscolari all'adduttore, da valutare contro Juventus"
+   "nota": "noie muscolari all'adduttore, assente contro la Juventus"
   },
   "5678": {
    "id": 5678,
@@ -5219,7 +5249,7 @@
   "5750": {
    "id": 5750,
    "tipo": "infortunato",
-   "nota": "problema fisico, da valutare"
+   "nota": "problema fisico, ipotesi rientro dalla seconda metà di dicembre"
   },
   "5820": {
    "id": 5820,
@@ -5276,11 +5306,6 @@
    "tipo": "infortunato",
    "nota": "frattura metatarso piede sinistro, tentativo rientro dalla seconda metà di dicembre"
   },
-  "6496": {
-   "id": 6496,
-   "tipo": "infortunato",
-   "nota": "peritendinite alla gamba destra, da valutare contro il Parma"
-  },
   "6549": {
    "id": 6549,
    "tipo": "infortunato",
@@ -5310,6 +5335,11 @@
    "id": 6717,
    "tipo": "infortunato",
    "nota": "rottura di tibia e perone gamba sinistra, rientro da fine dicembre"
+  },
+  "6822": {
+   "id": 6822,
+   "tipo": "dubbio",
+   "nota": "contusione al ginocchio, in dubbio contro Udinese"
   },
   "6925": {
    "id": 6925,
@@ -5348,8 +5378,8 @@
   },
   "7220": {
    "id": 7220,
-   "tipo": "infortunato",
-   "nota": "infiammazione al ginocchio, da valutare per Genova"
+   "tipo": "dubbio",
+   "nota": "infiammazione al ginocchio, in dubbio dal 1' a Genova"
   },
   "7223": {
    "id": 7223,
@@ -5370,6 +5400,11 @@
    "id": 7314,
    "tipo": "infortunato",
    "nota": "edema muscolare alla gamba, da valutare contro Atalanta"
+  },
+  "7318": {
+   "id": 7318,
+   "tipo": "dubbio",
+   "nota": "noie fisiche, in dubbio contro il Napoli"
   },
   "7351": {
    "id": 7351,
@@ -5394,7 +5429,7 @@
   "7532": {
    "id": 7532,
    "tipo": "infortunato",
-   "nota": "problema al ginocchio, assente contro la Fiorentina"
+   "nota": "sovraccarico post-traumatico al ginocchio destro, assente contro la Fiorentina"
   },
   "7533": {
    "id": 7533,
@@ -5434,12 +5469,7 @@
   "7615": {
    "id": 7615,
    "tipo": "infortunato",
-   "nota": "problema al piede, da valutare per Milano"
-  },
-  "7626": {
-   "id": 7626,
-   "tipo": "infortunato",
-   "nota": "frattura della falange della mano destra, rientro da metà dicembre"
+   "nota": "problema al piede, assente a Milano"
   },
   "7627": {
    "id": 7627,
